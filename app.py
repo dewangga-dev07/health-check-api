@@ -17,5 +17,12 @@ def visit():
 def info():
 	return {"nama": "Dewangga Putra Wibawa", "status": "Siswa SMKN 2 Yogyakarta"}
 
+@app.route("/skills")
+def skills():
+	return {
+		"skills" : ["Docker", "Github Actions", "Linux", "SSH"],
+		"status" : "Siap PKL Di Coding Collective!"
+	}
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
