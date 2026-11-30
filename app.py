@@ -27,4 +27,3 @@ def skills():
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
 
-ini_variabel_ngaco_tanpa_tanda_kutip = "ini pasti error
