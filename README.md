@@ -35,6 +35,7 @@ Pastikan Docker dan Docker Compose sudah terinstall.
 
 ```bash
 docker compose up -d --build
+```
 
 ## 🔄 CI/CD Pipeline
 Setiap kali ada `git push` ke branch `main`, GitHub Actions akan otomatis:
