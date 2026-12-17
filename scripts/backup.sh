@@ -1,8 +1,8 @@
 #!/bin/bash
 
-FOLDER_ASLI="/home/dewangga/health-check-api"
+FOLDER_ASLI="/home/ubuntu/apps/health-check-api"
 
-FOLDER_BACKUP="/home/dewangga/backup"
+FOLDER_BACKUP="/home/ubuntu/backup"
 
 mkdir -p "$FOLDER_BACKUP"
 
